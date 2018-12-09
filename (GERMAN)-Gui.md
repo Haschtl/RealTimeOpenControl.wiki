@@ -8,7 +8,9 @@
   - Datei:
     - Session laden, speichern
     - Daten importieren, exportieren
-    - TCP-Server : TCP-Server starten und beenden
+    - TCP-Server : TCP-Server starten, beenden und Passwort festlegen
+    - HTML-Server : HTML-Server starten und beenden (läuft an Port 5006)
+    - Telegram-Bot : Telegram-Bot aktivieren und Token eintragen
     - Minimize to SystemTray aktivieren/deaktivieren
     - Beenden
   - Fenster: Dockfenster ein/ausblenden
@@ -54,6 +56,7 @@
 **HELL BLAU**: Event-Bereich
 
 - Events von allen Signalen werden hier dargestellt
+- Filterfunktion, um nach Text zu filtern, oder nach Event-Priorität (Mitteilung, Warnung, Fehler)
 
 ### Trigger Menü
 
