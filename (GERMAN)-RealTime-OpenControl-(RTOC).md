@@ -1,7 +1,9 @@
 RealTime OpenControl (RTOC) ist ein Programm zum Aufzeichnen von Messdaten verschiedenster Messgeräte. Es bietet folgende Möglichkeit: 
 
-- Python-Skript in Echtzeit einbinden
+- Python-Skript in Echtzeit einbinden (numpy, scipy, math und RTOC-Bibliothek automatisch importiert)
 - Daten aus anderen Prozessen oder über das Netzwerk mittels TCP empfangen
+- RTOC-Instanz über das Netzwerk mit dem Plugin "NetWoRTOC" steuern.
+- RTOC-Instanz mit Telegram-Bot steuern
 - Geräteparameter in Echtzeit anpassen.
 - Neue Signale in Echtzeit erzeugen (mit Skripten)
 - Events plotten (Text und vertikale Linie)
@@ -21,11 +23,9 @@ Geschrieben in Python3 mit einer Oberfläche von PyQT5 und PyQtGraph stellt das 
   - Was bedeutet der Trigger?
   - Welche Funktionen stehen zur Verfügung?
   - [RTOC-Library und Standartfunktionen für Skripte](ScriptLibrary)
+- [Kann ich von jedem Gerät auf die Daten zugreifen?](Remote)
 - [Wie benutze ich die graphische Oberfläche?](Gui)
 - [Wie sende ich Messdaten aus einem anderen Prozess/ über das Netzwerk?](ClientCommunication)
+- [Wie erzeuge ich einen Telegram-Bot?](telegram)
+- [Wie steuere ich einen RTOC-Server über TCP im Netzwerk?](networtoc)
 - [Wo finde ich Beispiele für Plugins, TCP und Skripte?](examples)
-
-# Nomenklatur
-
-- Plugin: Ein Plugin, das Daten eines Messgeräts erfasst und an den Logger weiterleitet
-- Signale: Ein Messdaten-Stream eines Plugins
