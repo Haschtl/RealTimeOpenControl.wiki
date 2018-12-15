@@ -1,10 +1,28 @@
 # Communication with TCP
 
-## TCP Port: 5050
+## TCP Port: 5050 (by default)
 
 The TCP connection can be encrypted with AES password. The JSON-Dict to be sent and received will be end-to-end-encrypted. This is integrated in the Python example below.
 
-The logger expects a JSON file (Python: dict) via TCP on port 5050 with the following keys (all optional):
+The communication has following format:
+
+```
+b'<Length(JSON)>,<Length(TAG)>,<Length(Nonce)>\n'
+b'<AES-Tag><AES-Nonce><JSON>'
+```
+
+Before sending the content, the content-length is sent in one line. This includes the JSON-size, Tag-size and Nonce-size. The length is the length of bytes of each part, where TAG and Nonce are only used in AES-encrypted-communication.
+
+A simple example for non-encrypted-communication is this:
+
+```
+b'21,0,0\n'
+b'{getSignalList: True}'
+```
+
+
+
+The content is formatted as a JSON file (Python: dict) with the following keys (all optional):
 
 | `plot = False`                                               | `True`: x and y data are plotted as one signal<br />`False`: x and y data are signals in pairs |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -23,6 +41,7 @@ The logger expects a JSON file (Python: dict) via TCP on port 5050 with the foll
 | `getEvent = ['Device.Signal',...]`                           | Server request for the events of a signal                    |
 | `getSignal = ['Device.Signal',...]`                          | Server request for signal data.                              |
 |                                                              |                                                              |
+
 | `plugin = {'Device1': {'start':True, 'get': ['PARAMETER', ...], 'FUNCTION()': [PARAMETERS], 'PARAMETER': VALUE}}` | TCP access to plugins with Dict. <br/>Top Dict-layer: Keys correspond to plugin names
 Devie Dict-layer: All keys are optional. 
 'start': Start and exit the plugin (True/False)
