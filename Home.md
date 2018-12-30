@@ -19,6 +19,7 @@ Written in Python3 with an interface of PyQT5 and PyQtGraph, the program provide
 
 # FAQ
 
+- [How can i get plugins from the community?](RTOC-Repo)
 - [How do I connect a new device?](PlugIns)
   - How do I create a sub-GUI for a device?
 - [How do I create my first script?](Skripte)
