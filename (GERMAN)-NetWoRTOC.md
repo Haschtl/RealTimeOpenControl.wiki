@@ -16,8 +16,9 @@ NetWoRTOC kann aber auch ganz normal über die Geräteliste in RTOC gestartet we
 
 NetWoRTOC umfasst vier Bereiche untereinander:
 1. Verbindungseinstellungen
-   - RTOC-Server Adresse einstellen
+   - RTOC-Server Adresse und port einstellen
    - RTOC-Server im Netzwerk suchen (sehr langsam, GUI hängt währenddessen)
+   - Verbinden: Falls der RTOC-Server passwort-geschützt ist, muss ein Passwort eingegeben werden und der Vorgang wiederholt werden
 2. Signalübersicht mit Streaming-Optionen
    - Auswahl der Signale, die angezeigt werden sollen
    - Einstellen der Aktualisierungsrate
