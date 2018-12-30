@@ -17,6 +17,7 @@ Geschrieben in Python3 mit einer Oberfläche von PyQT5 und PyQtGraph stellt das 
 
 # FAQ
 
+- [Wie beziehe ich Plugins von der RTOC-Community?](RTOC-Repo)
 - [Wie binde ich ein neues Gerät ein?](PlugIns)
   - Wie erstelle ich eine Sub-GUI für ein Gerät?
 - [Wie erstelle ich mein erstes Skript?](Skripte)
