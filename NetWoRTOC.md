@@ -19,8 +19,9 @@ NetWoRTOC can also be started normally via the device list in RTOC.
 NetWoRTOC-GUI provides four areas:
 
 1. Connection settings
-   - Setting the RTOC server address
+   - set RTOC server address and port
    - Find RTOC server in network (this will take some time)
+   - Connect: If the RTOC-Server is password-protected, you're forced to enter a password and retry to connect
 2. Signal overview with streaming options
    - Selection of the signals to be displayed
    - Setting the refresh rate
