@@ -8,12 +8,15 @@
   - File:
     - Load, save session
     - Import, export data
+    - Activate/deactivate Minimize to SystemTray
+    - Exit
+  - Devices:
+    - Add/remove device : Download device-plugins from the RTOC-Repository
+  - Network:
     - TCP-Server : Start TCP-Server, quit and set password
     - HTML server : Start and stop HTML server (running on port 5006)
     - Telegram-Bot : Activate telegram bot and enter token
-    - Activate/deactivate Minimize to SystemTray
-    - Exit
-  - Window: Show/Hide Dock-windows
+  - Subwindows: Show/Hide Dock-windows
   - Language: Language selection
   - Help: Info and Help
 
