@@ -8,6 +8,9 @@
   - Datei:
     - Session laden, speichern
     - Daten importieren, exportieren
+  - Geräte:
+    - Geräte hinzufügen/entfernen : Lade Geräte-plugins aus der RTOC-Repository herunter
+  - Netzwerk:
     - TCP-Server : TCP-Server starten, beenden und Passwort festlegen
     - HTML-Server : HTML-Server starten und beenden (läuft an Port 5006)
     - Telegram-Bot : Telegram-Bot aktivieren und Token eintragen
