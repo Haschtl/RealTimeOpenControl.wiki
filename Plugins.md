@@ -4,7 +4,7 @@ Some PlugIns are already available, these also serve as examples.
 
 A plugin must be stored as a '.py' file in the RTOC-userfolder:
 
-`~/Documents/devices/`
+`~/.RTOC/devices/`
 
 ## Minimum
 
